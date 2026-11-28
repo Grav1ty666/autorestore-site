@@ -601,26 +601,26 @@ body, .f-header, .f-hero, .f-intro, .f-demo-head, .f-demo-note, .f-section, .f-f
 
 /* Photos are shared across sections and open into a keyboard-accessible viewer. */
 .f-photo-strip { grid-template-columns:repeat(3,minmax(0,1fr)); }
-.f-photo { display:block; padding:0; width:100%; cursor:zoom-in; }
-.f-photo:focus-visible { outline:3px solid #673abc; outline-offset:4px; }
+.f-photo { display:block; padding:0; width:100%;  }
+
 .f-card-photo { position:relative; width:100%; margin-top:auto; padding:0; aspect-ratio:1.8; }
 .f-card p { margin-bottom:22px; }
 .f-card-photo img, .f-requirement-photos img { object-fit:cover; }
 .f-requirement-photos { display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:480px; margin-top:28px; }
 .f-requirement-photos .f-photo { aspect-ratio:1.5; }
-.f-photo-dialog { max-width:none; max-height:none; width:100%; height:100%; margin:0; padding:24px; border:0; background:transparent; color:#fff; }
-.f-photo-dialog::backdrop { background:rgba(10,11,15,.88); }
-.f-photo-view { position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center; }
-.f-photo-view img { display:block; max-width:calc(100% - 130px); max-height:100%; object-fit:contain; border-radius:10px; }
-.f-photo-view button { position:absolute; display:grid; place-items:center; width:44px; height:44px; border:1px solid #ffffff80; border-radius:50%; background:#101015a8; color:#fff; font:28px/1 sans-serif; cursor:pointer; }
-.f-photo-view button:hover, .f-photo-view button:focus-visible { background:#ffffff38; outline:2px solid #fff; outline-offset:3px; }
-.f-photo-close { top:0; right:0; } .f-photo-prev { left:0; top:50%; transform:translateY(-50%); } .f-photo-next { right:0; top:50%; transform:translateY(-50%); }
+
+
+
+
+
+
+  
 @media(max-width:760px) {
  .f-photo-strip { grid-template-columns:repeat(3,minmax(0,1fr)); }
  .f-card-photo { margin-top:18px; aspect-ratio:2; }
- .f-photo-dialog { padding:12px; }
- .f-photo-view img { max-width:100%; max-height:calc(100% - 110px); }
- .f-photo-prev { left:0; } .f-photo-next { right:0; }
+ 
+ 
+  
 }
 
 /* Align the requirements panel with the full height of the adjacent content. */
@@ -702,7 +702,7 @@ body { line-height:1.6; }
 .f-photo, .f-photo img { border-radius:14px; }
 .f-photo { border:1px solid #e1e5ea; background:#f7f8fa; box-shadow:0 4px 16px #172b4010; transition:transform 200ms ease, box-shadow 200ms ease; }
 .f-photo:hover { transform:translateY(-3px); box-shadow:0 8px 24px #172b401c; }
-.f-photo img { filter:saturate(.65); transition:transform 200ms ease; }
+.f-photo img { transition:transform 200ms ease; }
 .f-photo:hover img { transform:scale(1.02); }
 .f-demo-section { padding:48px 0; }
 .f-demo-head { gap:32px; }
@@ -751,7 +751,193 @@ body { line-height:1.6; }
 @media(prefers-reduced-motion:no-preference) {
  .page-reveal { transition:opacity 550ms ease, transform 550ms ease; transition-delay:var(--reveal-delay,0ms); }
 }
-</style></head><body><header class="f-header"><nav class="f-wrap f-nav" aria-label="Main navigation"><a class="f-brand" href="#top"><img src="mark.svg" alt="">Recovery and Backup OS</a><div class="f-navlinks"><a href="#demo">Demo</a><a href="#how">How it works</a><a href="#requirements">Requirements</a></div><a class="f-button" href="https://github.com/Grav1ty666/recovery-backup-os#readme">Documentation</a></nav></header><main id="top"><section class="f-hero"><div class="f-wrap f-hero-grid"><div><h1>Make room<br>for <em>recovery.</em></h1><p class="f-lede">A dedicated backup and recovery environment for Windows. Set it up once, and access it from your boot menu when you need it.</p><div class="f-actions"><a class="f-button" href="https://github.com/Grav1ty666/recovery-backup-os/releases/download/v1.0.1/RecoveryBackupOS-Installer.exe">Download for Windows</a><a class="f-button light" href="#demo">Try the demo</a></div></div><div class="f-hero-art" aria-hidden="true"><div class="f-orbit"></div><div class="f-orbit two"></div><div class="f-square"></div><div class="f-drive"><div class="f-drive-top"><span>RECOVERY OS</span><div class="f-indicator"><i></i><i></i><i></i></div></div><div class="f-drive-label">Ready when<br>you need it.</div></div><div class="f-float one">BACKUP</div><div class="f-float two">RECOVERY</div></div></div></section><section class="f-intro"><div class="f-wrap"><div><h2>See it in action.</h2></div><div class="f-intro-copy"><p>Explore the boot menu before installing. The interactive demo is a simulation and does not change your device.</p><div class="f-intro-tags" aria-label="Demo details"><span>Boot menu</span><span>Interactive</span><span>No disk changes</span></div></div></div><div class="f-photo-strip"><button type="button" class="f-photo f-photo-open " data-photo="photos/laptop-desk.jpg" data-alt="A laptop on a desk" aria-label="View photo: A laptop on a desk"><img src="photos/laptop-desk.jpg" alt="" loading="lazy" decoding="async"></button><button type="button" class="f-photo f-photo-open " data-photo="photos/open-drive.jpg" data-alt="A hard drive on a table" aria-label="View photo: A hard drive on a table"><img src="photos/open-drive.jpg" alt="" loading="lazy" decoding="async"></button><button type="button" class="f-photo f-photo-open " data-photo="photos/hard-drive.jpg" data-alt="A close-up of an open hard drive" aria-label="View photo: A close-up of an open hard drive"><img src="photos/hard-drive.jpg" alt="" loading="lazy" decoding="async"></button></div></section><section class="f-demo-section" id="demo"><div class="f-wrap"><div class="f-demo-head"><div><h2>Take a closer look.</h2></div><p>The demo starts when it comes into view. Choose a boot option to explore the workflow.</p></div><div class="f-demo-card"><h3>Firmware-level recovery support</h3><div class="product simulator" id="simulator"><div class="bar"><button type="button" class="power-button" id="sim-power" aria-label="Power on" aria-pressed="false"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v10M6.3 5.7a8 8 0 1 0 11.4 0"/></svg> <span>Power on</span></button><button type="button" class="fullscreen-button" id="sim-fullscreen" aria-label="View demo fullscreen" aria-pressed="false"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg> <span>Fullscreen</span></button></div><div class="sim-screen" id="sim-screen"><div class="sim-scene"><div id="sim-off" class="sim-off"></div><div class="sim-menu" id="sim-menu" aria-label="Boot menu demo"><div class="sim-heading">GNU GRUB&nbsp; version 2.12</div><div class="sim-options" role="group" aria-label="Boot options"><button class="sim-option selected" type="button" data-boot="windows">Windows Boot Manager</button><button class="sim-option" type="button" data-boot="recovery">recovery OS</button><button class="sim-option" type="button" data-boot="backup">backup OS</button></div><div class="sim-foot">Use the ▲ and ▼ keys to select which entry is highlighted.<br>Press enter to boot the selected OS.<div id="grub-countdown" class="grub-countdown" hidden></div></div></div><div id="sim-black" class="sim-black" hidden></div><div id="sim-ami" class="sim-ami" hidden><div class="ami-head"><img class="ami-logo" src="ami-logo.svg" alt="American Megatrends"></div><pre>AMIBIOS(C)2021 American Megatrends, Inc.
+
+#implementation { scroll-margin-top: 5rem; }
+.f-implementation { margin-top: 1.5rem; border-top: 1px solid #dce3eb; }
+.f-implementation details { border-bottom: 1px solid #dce3eb; }
+.f-implementation summary { cursor: pointer; padding: 1rem .3rem; font-weight: 700; }
+.f-implementation summary span { margin: 0 .85rem; color: #465a70; font-variant-numeric: tabular-nums; }
+.f-implementation details[open] { background: #f5f8fc; }
+.f-implementation details > div { max-width: 74ch; padding: 0 1rem 1.2rem; line-height: 1.65; }
+.f-implementation details h3 { margin: .9rem 0 .3rem; font-size: 1rem; }
+.f-implementation details p { margin: 0 0 .6rem; }
+.f-implementation details a { color: #174d80; text-decoration: underline; }
+
+.f-hero-art::before {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(circle, #6b91b5 1px, transparent 1.3px) 0 0 / 15px 15px;
+  mask-image:radial-gradient(ellipse, #000 20%, transparent 72%); opacity:.28;
+}
+.f-boot-preview {
+  position:relative; width:min(100%, 440px); padding:clamp(14px, 2vw, 24px);
+  border:1px solid #d6e1ee; border-radius:16px; background:#fcfdff;
+  box-shadow:0 18px 48px #16355516; color:#14273b;
+}
+.f-boot-preview__header { display:flex; justify-content:space-between; gap:12px; align-items:center; font-weight:700; }
+.f-boot-preview__header span:last-child { font-size:.75rem; color:#435974; }
+.f-boot-preview ul { list-style:none; padding:0; margin:14px 0; display:grid; gap:6px; }
+.f-boot-preview li { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:2px 10px; padding:9px 12px; border-radius:8px; background:#f1f5f9; }
+.f-boot-preview li:last-child { background:#e5f0fe; color:#124c8b; }
+.f-boot-preview li span { font-size:.8rem; color:#465b72; }
+.f-boot-preview a { color:#075ba9; font-size:.9rem; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+
+.f-header {
+  position:sticky; top:0; z-index:30;
+  background:rgb(250 251 252 / 86%);
+  -webkit-backdrop-filter:blur(16px);
+  backdrop-filter:blur(16px);
+}
+main section[id] { scroll-margin-top:6rem; }
+.f-hero {
+  position:relative;
+  background:radial-gradient(ellipse at 82% 36%, #eaf1fa, transparent 56%), #fafbfc;
+}
+.f-hero::before {
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045 .32' numOctaves='3' seed='12' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23grain)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+}
+.f-hero-grid { position:relative; }
+.f-hero h1 { font-weight:800; }
+.f-hero .f-lede { font-size:clamp(.93rem, 1.3vw, 1rem); color:#516071; }
+.f-hero .f-button.light { background:#fff; }
+.f-boot-preview {
+  background:rgb(253 254 255 / 74%);
+  -webkit-backdrop-filter:blur(15px);
+  backdrop-filter:blur(15px);
+  box-shadow:0 24px 66px #25476d16, 0 8px 25px #5578980c;
+}
+.f-photo, .f-card { box-shadow:0 15px 44px #344d6510, 0 4px 15px #344d6508; }
+.f-photo:hover { box-shadow:0 20px 50px #344d6518; }
+.f-demo-section { background:#131922; color:#f5f7fc; border-color:#252e3b; }
+.f-demo-section .f-demo-head h2 { color:#fff; }
+.f-demo-section .f-demo-head p, .f-demo-section .f-demo-note { color:#b9c5d5; }
+.f-demo-section .f-demo-card {
+  background:#1c2532; color:#f5f7fc; border-color:#344154;
+  box-shadow:0 22px 60px #05091155;
+}
+.f-demo-section .f-demo-card > h3 { color:#f5f7fc; }
+@media(prefers-reduced-motion:no-preference) {
+  .f-hero h1.page-reveal { transform:translateY(15px); transition-duration:950ms; }
+  .f-hero h1.page-reveal.is-visible { transform:translateY(0); }
+}
+
+html { color-scheme:dark; background:#101620; }
+body, .f-intro, .f-section, .f-conditions { background:#101620; color:#eef4fc; border-color:#273342; }
+.f-header { background:rgb(16 22 32 / 85%); border:0; box-shadow:none; color:#eef4fc; }
+.f-brand img { filter:brightness(0) invert(1); }
+.f-hero { background:radial-gradient(ellipse at 82% 36%, #263d59, transparent 56%), #101620; color:#eef4fc; border:0; }
+.f-hero h1 em, .f-boot-preview a, .f-implementation details a { color:#8bc1ff; }
+.f-hero .f-lede, .f-intro p, .f-conditions p, .f-card p, .f-boot-preview li span, .f-boot-preview__header span:last-child { color:#b7c7db; }
+.f-hero .f-button.light, .f-boot-preview, .f-conditions ul, .f-card, .f-intro-tags span, .f-card .f-chip {
+  background:#1b2736; color:#eef4fc; border-color:#36465b;
+}
+.f-boot-preview { background:rgb(27 39 54 / 78%); }
+.f-boot-preview li { background:#253448; }
+.f-boot-preview li:last-child { background:#294565; color:#d8eaff; }
+.f-implementation, .f-implementation details, .f-conditions li { border-color:#36465b; }
+.f-implementation details[open] { background:#192637; }
+.f-implementation summary span { color:#a8c4e2; }
+.f-implementation summary { display:flex; align-items:center; }
+.f-implementation summary::-webkit-details-marker { display:none; }
+.f-implementation summary::before { content:""; width:.45rem; height:.45rem; border:solid currentColor; border-width:0 2px 2px 0; transform:rotate(-45deg); }
+.f-implementation details[open] summary::before { transform:rotate(45deg); }
+@media(prefers-reduced-motion:no-preference) {
+  .f-implementation summary::before { transition:transform .22s ease; }
+}
+.f-site-footer { background:#0c121b; color:#b7c7db; }
+.f-site-footer .f-footer { display:grid; grid-template-columns:2fr 1fr 1fr; gap:2rem; padding:3rem 0; border:0; color:inherit; align-items:start; }
+.f-site-footer h2, .f-site-footer h3 { margin:0 0 .6rem; color:#eef4fc; }
+.f-site-footer p { max-width:36ch; margin:0; }
+.f-site-footer nav a { display:block; margin:.45rem 0; color:#c4dcf8; }
+@media(max-width:640px) { .f-site-footer .f-footer { grid-template-columns:1fr 1fr; gap:1.25rem; } .f-site-footer .f-footer > div { grid-column:1/-1; } }
+
+.f-header { background:transparent; backdrop-filter:none; -webkit-backdrop-filter:none; }
+.f-header::before {
+  content:""; position:absolute; z-index:-1; inset:0 0 -26px; pointer-events:none;
+  background:rgb(16 22 32 / 82%);
+  -webkit-backdrop-filter:blur(16px);
+  backdrop-filter:blur(16px);
+  mask-image:linear-gradient(#000 56%, transparent);
+}
+.f-hero::before { mask-image:linear-gradient(transparent, #000 24%, #000 76%, transparent); }
+.f-intro .f-wrap { grid-template-columns:1fr; }
+.f-demo-section { background:#101620; }
+.f-demo-section .f-demo-card { background:transparent; border:0; box-shadow:none; padding:0; }
+.f-demo-section .f-demo-card .product { border:1px solid #35404f; box-shadow:0 18px 52px #05091148; }
+.f-boot-preview, #how .f-card, .f-conditions ul, .f-implementation details[open] {
+  background:rgb(53 73 99 / 30%);
+  border-color:rgb(164 193 225 / 23%);
+  box-shadow:inset 0 1px 2px rgb(211 233 255 / 24%), inset 0 -1px 1px rgb(170 204 243 / 12%), 0 12px 36px rgb(4 11 22 / 23%);
+  -webkit-backdrop-filter:blur(2px) saturate(125%);
+  backdrop-filter:blur(2px) saturate(125%);
+}
+#how .f-card:hover { background:rgb(65 91 123 / 30%); }
+.f-photo { border-color:rgb(164 193 225 / 23%); background:rgb(53 73 99 / 30%); }
+
+#requirements .f-condition-grid > ul > li { color:#bdcde0; }
+#requirements .f-condition-grid > ul > li :is(strong, b, h3) { color:#f1f6ff; }
+#demo .f-demo-card #simulator,
+#demo #sim-screen { border-radius:16px; overflow:hidden; }
+#demo #simulator:fullscreen, #demo #simulator:fullscreen #sim-screen { border-radius:0; }
+main {
+  position:relative; isolation:isolate;
+  background:radial-gradient(ellipse at 10% 36%, #202f45 0, transparent 31%),
+             radial-gradient(ellipse at 91% 77%, #21344c 0, transparent 33%), #101620;
+}
+main::before {
+  content:""; position:absolute; z-index:-1; inset:0; opacity:.035; pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045 .32' numOctaves='3' seed='12' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23808080' filter='url(%23grain)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+}
+main > :is(.f-intro, .f-demo-section, .f-section, .f-conditions) { background:transparent; }
+
+main .f-section-heading :is(h1, h2) {
+  margin:0 0 1rem;
+  font:600 clamp(40px, 5vw, 72px)/1.04 Optima, "Heading Belleza", sans-serif;
+  letter-spacing:-.025em;
+  max-width:none;
+}
+main .f-section-heading > p {
+  margin:0; max-width:none;
+  font:400 1rem/1.6 "Recovery Outfit", sans-serif;
+  color:#dce6f3;
+}
+main .f-section-heading { margin:0 0 1.5rem; }
+.f-hero-grid > .f-section-heading, .f-intro .f-section-heading,
+#implementation .f-section-heading, .f-condition-grid > .f-section-heading { margin-bottom:0; }
+.f-condition-grid > .f-section-heading { grid-column:1/-1; }
+</style><link rel="stylesheet" href="rebuild.css"><script src="rebuild.js" defer></script></head><body class="rebuild"><header class="r-nav"><div class="f-wrap"><a href="#top">Recovery &amp; Backup OS</a><nav aria-label="Chapters"><a href="#hardware">Hardware</a><a href="#demo">Simulator</a><a href="#implementation">Mechanism</a><a href="#requirements">Requirements</a></nav></div><span class="r-progress" aria-hidden="true"></span></header>
+<main id="top"><section class="r-hero f-wrap"><div><h1>Recovery starts<br>before failure.</h1><p>Build an offline backup and recovery environment for your Windows system partition.</p><div class="f-actions"><a class="f-button" href="https://files.mali040929.dpdns.org/MyPrograms/RecoveryBackupOS/RecoveryBackupOS-Setup-v1.1.0.exe">Download for Windows</a><a class="r-link" href="#hardware">Explore the workflow ↓</a></div></div><div class="r-boot-choice">
+  <h2>Choose a recovery task</h2>
+  <fieldset>
+    <legend>Boot option</legend>
+    <label><input type="radio" name="boot-choice" value="backup" checked> Backup OS</label>
+    <label><input type="radio" name="boot-choice" value="restore"> Recovery OS</label>
+  </fieldset>
+  <div class="r-task-preview" aria-live="polite">
+    <p><strong>Capture a system image</strong></p>
+    <ol><li>Start the live environment.</li><li>Locate the Windows partition and image store.</li><li>Save the image to the repository.</li></ol>
+  </div>
+  <a class="r-link" href="#demo">Try the boot simulator ↓</a>
+</div></section>
+<section id="hardware" class="r-chapter f-wrap"><h2>Inside the workflow</h2><p>Scroll through the stages or select a hotspot on the drive.</p><div class="r-story"><figure class="r-stage">
+<svg class="r-drive-photo" viewBox="0 0 1200 800" role="img" aria-label="Photograph of an open hard drive with the original actuator arm animated as you scroll">
+  <defs>
+    <image id="r-drive-source" href="photos/hard-drive.jpg" width="1200" height="800"/>
+    <path id="r-arm-outline" d="M367 296 L393 293 Q408 325 422 341 L465 384 L507 425 L543 452 L556 474 L583 505 L550 491 L529 481 L502 460 L452 435 L410 414 L367 394 L346 386 L343 395 L332 388 Q317 375 321 350 Z"/>
+    <clipPath id="r-arm-cut"><use href="#r-arm-outline"/></clipPath>
+    <filter id="r-repair-feather" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2"/></filter>
+    <mask id="r-repair-mask"><use href="#r-arm-outline" fill="white" stroke="white" stroke-width="4" filter="url(#r-repair-feather)"/></mask>
+  </defs>
+  <use href="#r-drive-source"/>
+  <g class="r-arm-repair" mask="url(#r-repair-mask)"><use href="#r-drive-source" transform="translate(0 -68)"/></g>
+  <g class="r-drive-arm"><use href="#r-drive-source" clip-path="url(#r-arm-cut)"/></g>
+</svg>
+<button class="r-hot r-platter" popovertarget="platter" aria-label="About the platter">+</button><button class="r-hot r-arm" popovertarget="arm" aria-label="About the actuator">+</button>
+<div id="platter" class="r-pop" popover><strong>Platter</strong><p>The surface stores data magnetically. In the recovery workflow, Linux sees the disk as a block device.</p><button popovertarget="platter" popovertargetaction="hide">Close</button></div>
+<div id="arm" class="r-pop" popover><strong>Actuator</strong><p>The actuator moves the read/write heads across the platter. Clonezilla works with partitions exposed to the operating system.</p><button popovertarget="arm" popovertargetaction="hide">Close</button></div>
+<figcaption><span id="r-current">01 / Deploy</span><span class="r-track"><i></i></span></figcaption></figure>
+<div class="r-steps"><article data-stage="01 / Deploy"><h3>Deploy from Windows.</h3><p>Choose where the images will live and review the disk plan before the installer stages the independent boot environment.</p></article><article data-stage="02 / Capture"><h3>Capture offline.</h3><p>Boot into Backup OS to capture a system image while Windows is offline. The first successful backup becomes the baseline.</p></article><article data-stage="03 / Restore"><h3>Restore the baseline.</h3><p>Boot into Recovery OS to replace the target Windows partition with the saved baseline.</p><a class="r-link" href="#demo">Try the boot menu ↓</a></article></div></div></section>
+<section class="f-demo-section" id="demo"><div class="f-wrap"><header class="f-section-heading"><h2>Boot into recovery.</h2><p>Choose a boot option in the simulator to explore the workflow.</p></header><div class="f-demo-card"><h3>Firmware-level recovery support</h3><div class="product simulator" id="simulator"><div class="bar"><button type="button" class="power-button" id="sim-power" aria-label="Power on" aria-pressed="false"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v10M6.3 5.7a8 8 0 1 0 11.4 0"/></svg> <span>Power on</span></button><button type="button" class="fullscreen-button" id="sim-fullscreen" aria-label="View demo fullscreen" aria-pressed="false"><svg class="site-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg> <span>Fullscreen</span></button></div><div class="sim-screen" id="sim-screen"><div class="sim-scene"><div id="sim-off" class="sim-off"></div><div class="sim-menu" id="sim-menu" aria-label="Boot menu demo"><div class="sim-heading">GNU GRUB&nbsp; version 2.12</div><div class="sim-options" role="group" aria-label="Boot options"><button class="sim-option selected" type="button" data-boot="windows">Windows Boot Manager</button><button class="sim-option" type="button" data-boot="recovery">recovery OS</button><button class="sim-option" type="button" data-boot="backup">backup OS</button></div><div class="sim-foot">Use the ▲ and ▼ keys to select which entry is highlighted.<br>Press enter to boot the selected OS.<div id="grub-countdown" class="grub-countdown" hidden></div></div></div><div id="sim-black" class="sim-black" hidden></div><div id="sim-ami" class="sim-ami" hidden><div class="ami-head"><img class="ami-logo" src="ami-logo.svg" alt="American Megatrends"></div><pre>AMIBIOS(C)2021 American Megatrends, Inc.
 
 ASUS ROG STRIX B350-F GAMING ACPI BIOS Revision 6042
 CPU: AMD Ryzen 5 5600 6-Core Processor
@@ -768,7 +954,32 @@ Detected ATA/ATAPI Devices...
 
 Please enter setup to recover BIOS setting.
 When RAID configuration was built, ensure to set SATA Configuration to RAID mode.
-Press F1 to Run SETUP</pre></div><div id="sim-countdown" class="sim-countdown" hidden><pre id="countdown-text"></pre></div><div id="sim-logs" class="sim-logs" hidden aria-hidden="true"><pre></pre></div><div id="sim-prepare" class="sim-prepare" hidden><div>The jobs in /etc/ocs/ocs-live.d/ are finished. Start Clonezilla now.</div><div id="prepare-task"></div><div>System disk: /dev/nvme0n1</div><div>Target partition: /dev/nvme0n1p3</div><div>Image store: /dev/nvme0n1p6</div><div id="prepare-image"></div><div>Setting the TERM as linux</div><div>Starting /usr/sbin/ocs-sr ...</div><div>******************************************************</div><div class="prepare-highlight">Clonezilla image dir: /home/partimag</div><div>******************************************************</div><div>Shutting down the Logical Volume Manager</div><div>Finished Shutting down the Logical Volume Manager</div><div class="prepare-highlight">Found /home/partimag is using FAT file system.</div><div>Selected device [nvme0n1p3] found!</div><div>The selected devices: nvme0n1p3</div><div>Activating the partition info in /proc... done!</div><div>Searching MTD block and eMMC boot devices... done!</div><div>Finished Shutting down the Logical Volume Manager</div></div><div id="sim-clone" class="sim-clone" hidden><div class="clone-window"><div class="clone-title">Partclone</div><div class="clone-content"><div>Partclone v0.3.50 http://partclone.org</div><div id="clone-action"></div><div>Reading Super Block</div><div>Calculating bitmap... Please wait...</div><div>done!</div><div>File system: &nbsp;NTFS</div><div>Device size: &nbsp;109.5 GB = 26744063 Blocks</div><div>Space in use: &nbsp;23.9 GB = 5825087 Blocks</div><div>Free Space: &nbsp;&nbsp;85.7 GB = 20918976 Blocks</div><div>Block size: &nbsp;&nbsp;4096 Byte</div><br><div>Elapsed: <span id="clone-elapsed">00:00:00</span> &nbsp; Remaining: <span id="clone-remaining">00:00:08</span></div><div>Current Block: <span id="clone-block">0</span> &nbsp; Total Block: 26744063</div><br><div>Data Block Process:</div><div class="clone-meter"><span class="clone-bar"></span><span class="clone-percent">0.00%</span></div><br><div>Total Block Process:</div><div class="clone-meter"><span class="clone-bar"></span><span class="clone-percent">0.00%</span></div></div></div></div><div id="sim-loading" class="sim-loading" hidden aria-live="polite"><svg class="windows-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#00adef" aria-hidden="true"><path d="M3 16 L47 10 L47 49 L3 49 Z M49 9.7 L97 3 L97 49 L49 49 Z M3 51 L47 51 L47 90 L3 84 Z M49 51 L97 51 L97 97 L49 90.3 Z"/></svg><div class="boot-original-loading" aria-hidden="true"><i><span></span><span></span><span></span><span></span><span></span></i></div></div></div><button type="button" class="sim-return" id="sim-return" hidden>Return to menu</button></div></div></div></div></section><section class="f-section" id="how"><div class="f-wrap"><h2>Set up. Back up.<br>Recover.</h2><div class="f-cards"><article class="f-card"><span class="f-step-icon f-step-deploy" aria-hidden="true"></span><h3>Deploy the environment</h3><p>Run the installer, choose a target disk and review the partition layout.</p><button type="button" class="f-photo f-photo-open f-card-photo" data-photo="photos/laptop-product.jpg" data-alt="A close-up of a laptop" aria-label="View photo: A close-up of a laptop"><img src="photos/laptop-product.jpg" alt="" loading="lazy" decoding="async"></button></article><article class="f-card"><span class="f-step-icon f-step-backup" aria-hidden="true"></span><h3>Create a backup</h3><p>Restart and select backup OS from the boot menu to create a system image.</p><button type="button" class="f-photo f-photo-open f-card-photo" data-photo="photos/portable-drive.jpg" data-alt="A portable drive connected to a laptop" aria-label="View photo: A portable drive connected to a laptop"><img src="photos/portable-drive.jpg" alt="" loading="lazy" decoding="async"></button></article><article class="f-card"><span class="f-step-icon f-step-recovery" aria-hidden="true"></span><h3>Restore when needed</h3><p>Select recovery OS and follow the documentation to restore from the baseline image.</p><button type="button" class="f-photo f-photo-open f-card-photo" data-photo="photos/open-drive.jpg" data-alt="A hard drive on a table" aria-label="View photo: A hard drive on a table"><img src="photos/open-drive.jpg" alt="" loading="lazy" decoding="async"></button></article></div></div></section><section class="f-section f-conditions" id="requirements"><div class="f-wrap f-condition-grid"><div><h2>Know your<br>setup.</h2><p>Back up important files separately. Read the documentation and verify the target disk and partition before proceeding.</p><a class="f-button" href="https://github.com/Grav1ty666/recovery-backup-os#readme">Read documentation</a><div class="f-requirement-photos"><button type="button" class="f-photo f-photo-open " data-photo="photos/laptop-workspace.jpg" data-alt="A laptop and monitor on a desk" aria-label="View photo: A laptop and monitor on a desk"><img src="photos/laptop-workspace.jpg" alt="" loading="lazy" decoding="async"></button><button type="button" class="f-photo f-photo-open " data-photo="photos/coding-workspace.jpg" data-alt="A computer workspace" aria-label="View photo: A computer workspace"><img src="photos/coding-workspace.jpg" alt="" loading="lazy" decoding="async"></button></div></div><ul><li><strong>System requirements</strong><br>x86-64 Windows with UEFI boot and GPT partitioning.</li><li><strong>Compatibility</strong><br>Secure Boot and BitLocker are not supported. Multi-boot compatibility has not been fully tested.</li><li><strong>Recovery scope</strong><br>Restoring overwrites the Windows partition. EFI partition and full-disk backups are not provided.</li></ul></div></section></main><footer class="f-wrap f-footer"><span>Recovery and Backup OS · Powered by Clonezilla</span><a href="https://github.com/Grav1ty666/recovery-backup-os">GitHub project</a></footer><dialog class="f-photo-dialog" aria-label="Photo viewer"><div class="f-photo-view"><button class="f-photo-close" type="button" aria-label="Close photo viewer">×</button><button class="f-photo-prev" type="button" aria-label="Previous photo">‹</button><img alt=""><button class="f-photo-next" type="button" aria-label="Next photo">›</button></div></dialog><script>
+Press F1 to Run SETUP</pre></div><div id="sim-countdown" class="sim-countdown" hidden><pre id="countdown-text"></pre></div><div id="sim-logs" class="sim-logs" hidden aria-hidden="true"><pre></pre></div><div id="sim-prepare" class="sim-prepare" hidden><div>The jobs in /etc/ocs/ocs-live.d/ are finished. Start Clonezilla now.</div><div id="prepare-task"></div><div>System disk: /dev/nvme0n1</div><div>Target partition: /dev/nvme0n1p3</div><div>Image store: /dev/nvme0n1p6</div><div id="prepare-image"></div><div>Setting the TERM as linux</div><div>Starting /usr/sbin/ocs-sr ...</div><div>******************************************************</div><div class="prepare-highlight">Clonezilla image dir: /home/partimag</div><div>******************************************************</div><div>Shutting down the Logical Volume Manager</div><div>Finished Shutting down the Logical Volume Manager</div><div class="prepare-highlight">Found /home/partimag is using FAT file system.</div><div>Selected device [nvme0n1p3] found!</div><div>The selected devices: nvme0n1p3</div><div>Activating the partition info in /proc... done!</div><div>Searching MTD block and eMMC boot devices... done!</div><div>Finished Shutting down the Logical Volume Manager</div></div><div id="sim-clone" class="sim-clone" hidden><div class="clone-window"><div class="clone-title">Partclone</div><div class="clone-content"><div>Partclone v0.3.50 http://partclone.org</div><div id="clone-action"></div><div>Reading Super Block</div><div>Calculating bitmap... Please wait...</div><div>done!</div><div>File system: &nbsp;NTFS</div><div>Device size: &nbsp;109.5 GB = 26744063 Blocks</div><div>Space in use: &nbsp;23.9 GB = 5825087 Blocks</div><div>Free Space: &nbsp;&nbsp;85.7 GB = 20918976 Blocks</div><div>Block size: &nbsp;&nbsp;4096 Byte</div><br><div>Elapsed: <span id="clone-elapsed">00:00:00</span> &nbsp; Remaining: <span id="clone-remaining">00:00:08</span></div><div>Current Block: <span id="clone-block">0</span> &nbsp; Total Block: 26744063</div><br><div>Data Block Process:</div><div class="clone-meter"><span class="clone-bar"></span><span class="clone-percent">0.00%</span></div><br><div>Total Block Process:</div><div class="clone-meter"><span class="clone-bar"></span><span class="clone-percent">0.00%</span></div></div></div></div><div id="sim-loading" class="sim-loading" hidden aria-live="polite"><svg class="windows-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#00adef" aria-hidden="true"><path d="M3 16 L47 10 L47 49 L3 49 Z M49 9.7 L97 3 L97 49 L49 49 Z M3 51 L47 51 L47 90 L3 84 Z M49 51 L97 51 L97 97 L49 90.3 Z"/></svg><div class="boot-original-loading" aria-hidden="true"><i><span></span><span></span><span></span><span></span><span></span></i></div></div></div><button type="button" class="sim-return" id="sim-return" hidden>Return to menu</button></div></div></div></div></section><section class="f-section" id="implementation" aria-labelledby="implementation-title">
+  <div class="f-wrap">
+    <header class="f-section-heading"><h2 id="implementation-title">Under the hood</h2><p>Select a stage to follow the handoff from Windows deployment to offline backup and recovery.</p></header>
+    <div class="f-implementation"><details name="implementation-step" open><summary><span>01</span>Launch and inspect</summary><div><p>The Windows launcher starts the deployment console, preferring Windows Terminal and using the classic console as a fallback. Deployment requires administrator privileges. The console inspects the disk and proposes a storage and compression plan for the operator to confirm before disk changes.</p><h3>Process boundary</h3><p>The Windows launcher opens the console. The deployment script handles disk changes and writes the configuration used after reboot. Imaging only runs later in the Linux environment.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/Launcher.cs">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>02</span>Choose image storage</summary><div><p>The deployment supports a new hidden backup partition, a new visible partition, or a tool-managed directory on an existing data partition. The running Windows volume cannot hold its own recovery image. Existing-volume candidates are checked for filesystem, encryption and identity. Keeping the image on the same physical disk does not protect it from disk failure.</p><h3>Disk and repository identity</h3><p>The runtime resolves the repository by filesystem UUID or partition GUID (PARTUUID). Target partitions are resolved by PARTUUID and checked against the configured GPT disk identity. In existing-volume mode, a token in the configuration must match the ownership file in the repository. Missing or ambiguous identifiers stop the operation.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/installer.ps1">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>03</span>Stage the recovery environment</summary><div><p>The Windows deployment stages an EFI boot loader and the packaged live Linux resources. The live payload contains the Linux kernel, initial RAM filesystem and compressed root filesystem. These components allow the recovery environment to start independently of the installed Windows session.</p><h3>Configuration handoff</h3><p>The runtime reads the persisted store mode, store identifier, system disk GPT identifier and target partition GUIDs. It rejects missing, invalid or duplicate values rather than guessing from Windows drive letters or Linux device names.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/installer.ps1">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>04</span>Hand off from firmware to Linux</summary><div><p>The deployment uses an x86-64 UEFI/GPT boot path. The project ships a GRUB EFI loader and boot configuration. Backup OS and Recovery OS lead to the live environment, where the startup script hands control to the recovery runtime.</p><h3>Runtime entry</h3><p>The boot loader starts the live kernel and initial RAM filesystem. The Linux startup path calls the runtime with a baseline, backup or recover action. The runtime checks that its disk, mount and Clonezilla utilities are available before resolving devices.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/grub-bootstrap.cfg">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>05</span>Capture and organize images</summary><div><p>The live environment uses Clonezilla to image the Windows system partition while Windows is offline. The first successful backup becomes the baseline. Later backups use timestamps, while the baseline remains the default image used by Recovery OS.</p><h3>Image lifecycle</h3><p>The runtime checks storage availability, creates an incomplete marker, then calls Clonezilla saveparts. A successful exit removes the marker. A failure retains it and reports the exit status. Post-backup image verification is disabled in this path, so success means the imaging command completed.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/recovery-runtime.sh">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>06</span>Restore the baseline</summary><div><p>Recovery OS reads the baseline from the configured image store and restores it to the Windows target partition. Restoring replaces the target partition contents with the state captured in that image. The tool does not restore the entire disk or the original EFI partition.</p><h3>Restore gates</h3><p>Before restoring, the runtime rejects an incomplete baseline and requires a regular partition-list file in BACKUP_OS. It then calls Clonezilla restoreparts with the resolved devices. These checks distinguish a usable candidate from a known incomplete write. They do not make restoration reversible.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/recovery-runtime.sh">View implementation</a></div></details>
+<details name="implementation-step"><summary><span>07</span>Manage or remove the deployment</summary><div><p>The management console exposes baseline management, log export and removal of the recovery environment. With existing-volume storage, removal keeps the host data partition and removes the tool-owned directory. With dedicated storage, removal can delete the dedicated backup partition. Uninstalling the Windows application alone does not remove the recovery environment.</p><h3>Baseline promotion and removal</h3><p>Before promoting a timestamped image, the console rechecks the selected volume identity and verifies that neither a baseline nor relevant incomplete markers exist. Promotion renames the directory to BACKUP_OS. Removal treats a shared data volume and a tool-created backup partition differently.</p><a href="https://github.com/Grav1ty666/recovery-backup-os/blob/main/source/uninstall-design.md">View implementation</a></div></details></div>
+  </div>
+</section>
+<section class="f-section f-conditions" id="requirements"><div class="f-wrap f-condition-grid"><header class="f-section-heading"><h2>Know your setup.</h2><p>Back up important files separately and verify the target disk and partition before proceeding.</p></header><div><figure class="r-compare" aria-label="Compare internal and portable drives">
+  <div class="r-compare-view">
+    <img src="photos/portable-drive.jpg" alt="Portable drive connected to a laptop" loading="lazy">
+    <img class="r-compare-before" src="photos/open-drive.jpg" alt="Internal hard drive" loading="lazy">
+    <span class="r-compare-divider" aria-hidden="true"><span>‹ ›</span></span>
+    <input type="range" min="0" max="100" value="50" aria-label="Internal drive reveal percentage">
+  </div>
+  <figcaption><span>Internal drive</span><span>Portable drive</span></figcaption>
+</figure>
+<div class="f-requirement-photos"><div class="f-photo"><img src="photos/laptop-workspace.jpg" alt="" loading="lazy" decoding="async"></div><div class="f-photo"><img src="photos/coding-workspace.jpg" alt="" loading="lazy" decoding="async"></div></div></div><ul><li><strong>System requirements</strong><br>x86-64 Windows with UEFI boot and GPT partitioning.</li><li><strong>Compatibility</strong><br>Secure Boot and BitLocker are not supported. Multi-boot compatibility has not been fully tested.</li><li><strong>Recovery scope</strong><br>Restoring overwrites the Windows partition. EFI partition and full-disk backups are not provided.</li></ul></div></section></main><footer class="f-site-footer"><div class="f-wrap f-footer">
+<div><h2>Recovery and Backup OS</h2><p>A dedicated Windows backup and recovery environment powered by Clonezilla.</p></div>
+<nav aria-label="Explore"><h3>Explore</h3><a href="#demo">Boot menu demo</a><a href="#implementation">Implementation</a><a href="#requirements">System requirements</a></nav>
+<nav aria-label="Project resources"><h3>Resources</h3><a href="https://github.com/Grav1ty666/recovery-backup-os/releases">Downloads and releases</a><a href="https://github.com/Grav1ty666/recovery-backup-os#readme">Documentation</a><a href="https://github.com/Grav1ty666/recovery-backup-os">Source code</a></nav>
+</div></footer><script>
 // 浏览器Fullscreen：Esc 可退出；不支持该功能时隐藏按钮。
 (() => {
  const panel=document.getElementById('simulator'), button=document.getElementById('sim-fullscreen');
@@ -837,27 +1048,32 @@ Press F1 to Run SETUP</pre></div><div id="sim-countdown" class="sim-countdown" h
   observer.observe(demo);
 })();
 
-(() => {
-  const dialog=document.querySelector('.f-photo-dialog');
-  const images=[...document.querySelectorAll('.f-photo-open')];
-  const preview=dialog.querySelector('img'); let selected=0, opener=null;
-  function show(index) { selected=(index+images.length)%images.length; preview.src=images[selected].dataset.photo; preview.alt=images[selected].dataset.alt; }
-  images.forEach((button,index)=>button.addEventListener('click',()=>{opener=button;show(index);dialog.showModal();}));
-  dialog.querySelector('.f-photo-close').addEventListener('click',()=>dialog.close());
-  dialog.querySelector('.f-photo-prev').addEventListener('click',()=>show(selected-1));
-  dialog.querySelector('.f-photo-next').addEventListener('click',()=>show(selected+1));
-  dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
-  dialog.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'){event.preventDefault();show(selected-1);}if(event.key==='ArrowRight'){event.preventDefault();show(selected+1);}});
-  dialog.addEventListener('close',()=>{if(opener)opener.focus({preventScroll:true});});
-})();
+
+
+// Replay the panel entrance on every native accordion toggle.
+document.querySelectorAll('.f-implementation details').forEach(step => {
+  const panel = step.querySelector(':scope > div');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let entrance;
+  step.querySelector('summary').addEventListener('click', event => {
+    event.preventDefault();
+    step.open = !step.open;
+    entrance?.forEach(animation => animation.cancel());
+    if (!step.open || motion.matches) return;
+    entrance = [...panel.children].map(text => text.animate(
+      [{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'translateY(0)' }],
+      { duration: 300, easing: 'ease-out' }
+    ));
+  });
+});
 
 // Reveal content once without moving focus or scroll position.
 (() => {
   if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const selectors = [
-    '.f-nav', '.f-hero-grid > div', '.f-intro .f-wrap > *', '.f-photo-strip .f-photo',
-    '.f-demo-head > *', '.f-demo-section .product', '.f-section > .f-wrap > h2',
-    '.f-card', '.f-condition-grid > div', '.f-condition-grid > ul', '.f-footer > *'
+    '.f-hero h1', '.f-hero-art', '.f-intro .f-wrap > *', '.f-photo-strip .f-photo',
+    '.f-demo-section .f-section-heading', '.f-demo-section .product', '#how .f-section-heading',
+    '.f-card', '.f-condition-grid > .f-section-heading', '.f-condition-grid > div', '.f-condition-grid > ul', '.f-footer > *'
   ];
   const elements = [...new Set(document.querySelectorAll(selectors.join(',')))];
   const observer = new IntersectionObserver(entries => {
